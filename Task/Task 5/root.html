@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Specific Root</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Number tools</p>
+    <h1>Specific Root</h1>
+    <p class="intro">Find the requested root of a number.</p>
+    <form id="root-form">
+      <label for="number">Number</label>
+      <input id="number" name="number" type="number" step="any" placeholder="For example, 64" required>
+      <label for="degree">Root degree (n)</label>
+      <input id="degree" name="degree" type="number" min="1" step="1" placeholder="For example, 2" required>
+      <button type="submit">Calculate root</button>    </form>
+    <p id="result" aria-live="polite"></p>
+  </main>
+  <script src="root.js"></script>
+</body>
+</html>

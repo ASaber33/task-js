@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f7fb">
+  <title>Subject Grades</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Student tools</p>
+    <h1>Subject Grades</h1>
+    <p class="intro">Enter each subject mark to calculate your total, percentage, and grade.</p>
+    <form id="grades-form">
+      <label for="physics">Physics <span>/ 60</span></label>
+      <input id="physics" name="physics" type="number" min="0" max="60" placeholder="0–60" required>
+      <label for="chemistry">Chemistry <span>/ 60</span></label>
+      <input id="chemistry" name="chemistry" type="number" min="0" max="60" placeholder="0–60" required>
+      <label for="biology">Biology <span>/ 60</span></label>
+      <input id="biology" name="biology" type="number" min="0" max="60" placeholder="0–60" required>
+      <label for="mathematics">Mathematics <span>/ 60</span></label>
+      <input id="mathematics" name="mathematics" type="number" min="0" max="60" placeholder="0–60" required>
+      <label for="computer">Computer <span>/ 60</span></label>
+      <input id="computer" name="computer" type="number" min="0" max="60" placeholder="0–60" required>
+      <button type="submit">Calculate grade</button>    </form>
+    <p id="result" aria-live="polite"></p>
+  </main>
+  <script src="grades.js"></script>
+</body>
+</html>

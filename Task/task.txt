@@ -1,0 +1,36 @@
+Task js => 
+1) print result without console, by dom
+2) user by input or prompt
+3) function
+4) each program has seprated html
+5) without using math object, or method, check method only
+
+1) Write a js program to input marks of five subjects Physics/50, Chemistry, Biology, Mathematics and Computer. Calculate and show to the user (the percentage and the grade) according to following: 
+	Percentage >= 90%: Grade A
+	Percentage >= 80%: Grade B
+	Percentage >= 70%: Grade C
+	Percentage >= 60%: Grade D
+	Percentage >= 40%: Grade E
+	Percentage <   40%: Grade F
+	NOTE:-
+	* The full mark of each subject is 60 and max grade: 300
+//________________________________________________________________
+
+2) Get 3 numbers from user and calculate max and minimum.required
+
+//________________________________________________________________
+
+3) Get 1 number from user and check if the number negative or positive. required
+
+//________________________________________________________________
+4) Get 1 number from user and check if the number even or odd.required
+//________________________________________________________________
+
+5) Calculate specific root of any number. required 
+number   64
+nth root 2
+
+//________________________________________________________________
+6) simple calculator + - * / % required
+num1, num2, operation
+//___________________________________________
